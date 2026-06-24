@@ -1,0 +1,55 @@
+{
+  "name": "beat.css",
+  "version": "0.1.0",
+  "description": "Tiny Web Audio to CSS variables library for audio reactive UI.",
+  "license": "MIT",
+  "author": "7g3n",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/7g3n/beat.css.git"
+  },
+  "bugs": {
+    "url": "https://github.com/7g3n/beat.css/issues"
+  },
+  "homepage": "https://github.com/7g3n/beat.css#readme",
+  "keywords": [
+    "audio",
+    "css",
+    "css-variables",
+    "web-audio",
+    "visualizer",
+    "audio-reactive"
+  ],
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "src",
+    "demo",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/beat-css.umd.js",
+  "module": "./dist/beat-css.es.js",
+  "types": "./dist/index.d.ts",
+  "unpkg": "./dist/beat-css.umd.js",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/beat-css.es.js",
+      "default": "./dist/beat-css.es.js"
+    }
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 demo",
+    "build": "npm run typecheck && vite build && tsc -p tsconfig.build.json",
+    "preview": "vite preview --host 127.0.0.1",
+    "typecheck": "tsc --noEmit"
+  },
+  "overrides": {
+    "esbuild": "^0.28.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vite": "^8.1.0"
+  }
+}

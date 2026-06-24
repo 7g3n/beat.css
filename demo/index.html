@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>beat.css demo</title>
+    <script type="module" src="./main.ts"></script>
+  </head>
+  <body>
+    <main class="shell">
+      <section class="stage" aria-label="Audio reactive preview">
+        <div class="brand-row">
+          <h1>beat.css</h1>
+          <span id="status" class="status">idle</span>
+        </div>
+
+        <div class="signal" aria-hidden="true">
+          <div class="signal-core"></div>
+          <div class="scanline"></div>
+        </div>
+
+        <div class="bars" aria-hidden="true">
+          <span style="--i: 0"></span>
+          <span style="--i: 1"></span>
+          <span style="--i: 2"></span>
+          <span style="--i: 3"></span>
+          <span style="--i: 4"></span>
+          <span style="--i: 5"></span>
+          <span style="--i: 6"></span>
+          <span style="--i: 7"></span>
+          <span style="--i: 8"></span>
+          <span style="--i: 9"></span>
+          <span style="--i: 10"></span>
+          <span style="--i: 11"></span>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="Controls">
+        <label class="file-picker">
+          <input id="file" type="file" accept="audio/*" />
+          <span>Audio file</span>
+        </label>
+
+        <audio id="audio" controls></audio>
+
+        <div class="button-row">
+          <button id="start" type="button">Start</button>
+          <button id="stop" type="button">Stop</button>
+        </div>
+
+        <label class="slider">
+          <span>Smoothing</span>
+          <input id="smoothing" type="range" min="0" max="0.98" step="0.01" value="0.82" />
+          <output id="smoothing-value">0.82</output>
+        </label>
+
+        <label class="slider">
+          <span>Sensitivity</span>
+          <input id="sensitivity" type="range" min="0.25" max="2.5" step="0.05" value="1" />
+          <output id="sensitivity-value">1.00</output>
+        </label>
+      </section>
+
+      <section class="meters" aria-label="CSS variables">
+        <div>
+          <span>volume</span>
+          <meter id="volume" min="0" max="1" value="0"></meter>
+        </div>
+        <div>
+          <span>bass</span>
+          <meter id="bass" min="0" max="1" value="0"></meter>
+        </div>
+        <div>
+          <span>mid</span>
+          <meter id="mid" min="0" max="1" value="0"></meter>
+        </div>
+        <div>
+          <span>treble</span>
+          <meter id="treble" min="0" max="1" value="0"></meter>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
